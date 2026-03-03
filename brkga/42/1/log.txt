@@ -1,0 +1,21 @@
+============================== LOG ==============================
+Instance: 42
+Run: 1
+Metaheuristic: BRKGA-MOEA/D
+Execution started at: Sat Feb 14 02:20:30 AM UTC 2026
+5
+
+Number of subproblems: 100
+Number of neighbors: 10
+Number of fixed turbines: 63
+Number of mobile turbines: 45
+Wind: 10.000000000000
+Angle: 60.000000000000
+
+Run time:
+
+real	145m18.909s
+user	35m2.066s
+sys	0m1.940s
+Execution ended at: Sat Feb 14 04:45:49 AM UTC 2026
+=================================================================
